@@ -8,8 +8,8 @@
 | STT | Họ và tên           | Mã sinh viên |
 | :-- | :------------------ | :----------- |
 | 1   | Mùa A Chạu          | 2023A0840    |
-| 2   | Lò Tuấn Anh         | [MSV ]       |
-| 3   | Tòng Thị Thanh Ngọc | [MSV ]       |
+| 2   | Lò Tuấn Anh         | 2023A0834       |
+| 3   | Tòng Thị Thanh Ngọc | 2023A0906    |
 | 4   | Anai Tông Dia Va    | 2023AN046       |
 
 ## Cách tạo/chọn CSDL và Import SQL
@@ -41,3 +41,6 @@ ThietKe/
 ```
 
 ---
+## Cách để có thể chỉnh sửa sơ đồ
+
+- Truy cấp `https://www.planttext.com/` sau đó dán tệp `.puml` ở thư mục `Mã nguồn sơ đồ uml` rồi chạy để ra sơ đồ
