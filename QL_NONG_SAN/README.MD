@@ -79,8 +79,8 @@ QL_NONG_SAN/
 
 ## 5. Phân công, đóng góp, kiểm thử và khai báo nguồn/AI
 
-- **Phân công công việc nhóm:** Xem chi tiết tại tệp [`phancong.md`](./phancong.md).
-- **Ghi nhận đóng góp thành viên:** Xem chi tiết tại tệp [`donggop.md`](./donggop.md).
+- **Phân công công việc nhóm:** Xem chi tiết tại tệp [`PHAN_CONG.md`](./PHAN_CONG.md).
+- **Ghi nhận đóng góp thành viên:** Xem chi tiết tại tệp [`DONG_GOP.md`](./DONG_GOP.md).
 - **Kết quả kiểm thử:** Hệ thống đã được kiểm thử qua các nhóm ca kiểm thử chức năng và bảo mật (dữ liệu đúng, dữ liệu sai/rỗng, không tìm thấy, phân quyền `Admin`/`NhanVien`, CSRF token, hết hạn phiên 30 phút, xuất/nhập CSV vùng trồng với tệp đúng/rỗng/sai cột/sai dữ liệu/trùng mã, xóa mềm/khôi phục bằng AJAX, tính công nợ đơn hàng và khôi phục mật khẩu). Chi tiết bảng ca kiểm thử và minh chứng được trình bày đầy đủ tại **Chương 4** của báo cáo.
 - **Khai báo nguồn tham khảo và sử dụng AI:**
   - Tham khảo tài liệu chính thức của PHP (PDO, Session, Password Hashing), MySQL (InnoDB, UTF8MB4) và chuẩn biểu diễn sơ đồ UML.
