@@ -26,7 +26,7 @@ QL_NONG_SAN/
 ├── assets/               # Tệp CSS, JS và hình ảnh giao diện
 ├── uploads/              # Thư mục lưu tệp tải lên (ví dụ: uploads/san_pham/)
 ├── database.sql          # Script khởi tạo cấu trúc CSDL quanly_nong_san và dữ liệu mẫu
-├── vung_trong_mau.csv    # Tệp CSV mẫu phục vụ chức năng nhập danh mục vùng trồng
+├── tep_mau.csv    # Tệp CSV mẫu phục vụ chức năng nhập danh mục vùng trồng
 ├── phancong.md           # Bảng phân công nhiệm vụ các thành viên trong nhóm
 ├── donggop.md            # Bảng ghi nhận mức độ hoàn thành và đóng góp của thành viên
 └── README.md             # Tài liệu hướng dẫn cài đặt, cấu hình và vận hành hệ thống
