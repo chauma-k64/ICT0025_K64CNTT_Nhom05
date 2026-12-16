@@ -7,7 +7,7 @@
 3. Mở `http://localhost/phpmyadmin`, tạo hoặc chọn cơ sở dữ liệu `quanly_nong_san`, rồi import tệp `database/database.sql`.
 4. Kiểm tra thông tin kết nối trong `config/config.php` (mặc định dùng MySQL `localhost`, tài khoản `root`, mật khẩu để trống; đường dẫn `/QL_NONG_SAN`).
 5. Truy cập `http://localhost/QL_NONG_SAN/` để mở website. Đăng nhập tại **Đăng nhập** bằng tài khoản nội bộ được cấp.
-
+6. Truy cập hệ thống trên web: `http://quanlynongsan.freedev.app `
 ## 2. Sử dụng hệ thống
 
 ### Khách truy cập
