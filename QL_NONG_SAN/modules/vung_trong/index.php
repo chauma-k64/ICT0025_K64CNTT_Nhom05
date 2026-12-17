@@ -49,6 +49,7 @@ require_once __DIR__ . '/../../includes/admin_header.php';
             + Thêm vùng trồng mới
         </button>
         <a href="export.php?q=<?= urlencode($tu_khoa ?? '') ?>" class="btn btn-secondary">Xuất CSV</a>
+        <a href="mau_csv.php" class="btn btn-secondary">Tải Mẫu</a>
 
         <?php if (co_quyen(['Admin'])): ?>
         <button type="button" class="btn btn-secondary" onclick="moModalImportCsvVt()">Nhập</button>
@@ -84,7 +85,8 @@ require_once __DIR__ . '/../../includes/admin_header.php';
                 <td><?= htmlspecialchars($row['ten_vung_trong'], ENT_QUOTES, 'UTF-8') ?></td>
                 <td><?= htmlspecialchars((string)$row['ban'], ENT_QUOTES, 'UTF-8') ?></td>
                 <td><?= htmlspecialchars((string)$row['xa'], ENT_QUOTES, 'UTF-8') ?></td>
-                <td data-css="u-white-space-nowrap-0ca503"><?= htmlspecialchars((string)$row['tinh'], ENT_QUOTES, 'UTF-8') ?></td>
+                <td data-css="u-white-space-nowrap-0ca503">
+                    <?= htmlspecialchars((string)$row['tinh'], ENT_QUOTES, 'UTF-8') ?></td>
                 <td><?= htmlspecialchars((string)$row['mo_ta'], ENT_QUOTES, 'UTF-8') ?></td>
                 <td class="action-cell">
                     <!-- Gắn dữ liệu vào thuộc tính data-* để JS đổ vào Modal Sửa an toàn -->
@@ -222,8 +224,8 @@ require_once __DIR__ . '/../../includes/admin_header.php';
         <form method="POST" action="delete.php">
             <input type="hidden" name="id_vung_trong" id="id_xoa_input">
             <div class="modal-body">
-                <p data-css="u-line-height-1-6-374aad">Bạn có chắc chắn muốn xóa vùng trồng: <strong id="ten_xoa_hien_thi"
-                        data-css="u-color-dc2626-610bd2"></strong>?</p>
+                <p data-css="u-line-height-1-6-374aad">Bạn có chắc chắn muốn xóa vùng trồng: <strong
+                        id="ten_xoa_hien_thi" data-css="u-color-dc2626-610bd2"></strong>?</p>
             </div>
 
             <div class="modal-footer">
@@ -295,19 +297,15 @@ async function guiFormModal(event, form, idKhungLoi) {
 }
 </script>
 <?php if (co_quyen(['Admin'])): ?>
-<div id="modalImportCsvVt"
-    data-css="u-display-none-position-fixed-inset-0-background-r-419952">
-    <div
-        data-css="u-background-fff-width-100-max-width-520px-border-f302f1">
-        <div
-            data-css="u-display-flex-justify-content-space-between-align-d4d70c">
+<div id="modalImportCsvVt" data-css="u-display-none-position-fixed-inset-0-background-r-419952">
+    <div data-css="u-background-fff-width-100-max-width-520px-border-f302f1">
+        <div data-css="u-display-flex-justify-content-space-between-align-d4d70c">
             <h3 data-css="u-color-14532d-41e5a9">Nhập danh sách vùng trồng từ CSV (UTF-8)</h3>
             <button type="button" onclick="dongModalImportCsvVt()"
                 data-css="u-background-none-border-none-font-size-22px-curso-7306fb">&times;</button>
         </div>
 
-        <div
-            data-css="u-background-f0fdf4-border-1px-solid-bbf7d0-paddin-2c89b2">
+        <div data-css="u-background-f0fdf4-border-1px-solid-bbf7d0-paddin-2c89b2">
             • Tải tệp mẫu chuẩn: <a href="mau_csv.php"
                 data-css="u-color-15803d-font-weight-700-text-decoration-und-1bb36d">Tải mẫu CSV vùng trồng</a><br>
             • Tệp CSV đã xuất dùng đúng cấu trúc để nhập lại; mã vùng trồng đã tồn tại sẽ bị từ chối.<br>
@@ -315,8 +313,7 @@ async function guiFormModal(event, form, idKhungLoi) {
             • Hệ thống tự động kiểm tra dữ liệu thiếu và trùng mã vùng trồng trước khi lưu.
         </div>
 
-        <div id="csvVtErrorBox"
-            data-css="u-display-none-background-fef2f2-color-b91c1c-bord-ac82d7">
+        <div id="csvVtErrorBox" data-css="u-display-none-background-fef2f2-color-b91c1c-bord-ac82d7">
         </div>
 
         <form id="formImportCsvVt" enctype="multipart/form-data">
